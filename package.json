@@ -4,7 +4,7 @@
   "description": "Export Tic-80 tiles and sprites to PNG images, and import image sheets back to cartridges.",
   "main": "src/lib/converter.js",
   "bin": {
-    "tic80-img": "./src/cli.js"
+    "tic80-img": "src/cli.js"
   },
   "scripts": {
     "tic80-img": "node src/cli.js"

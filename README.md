@@ -328,7 +328,7 @@ MIT - Use freely in your projects.
 - [Sharp](https://sharp.pixelplumbing.com/) - Image processing
 - [Inquirer.js](https://github.com/SBoudrias/Inquirer.js) - Interactive CLI prompts
 
-## Future Roadmap ()
+## Future Roadmap (?)
 
 - [ ] Palette editing
 - [ ] Support for 2/1 bits per pixel
